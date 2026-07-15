@@ -1,0 +1,10 @@
+data/raw/
+data/processed/
+*.zip
+*.db
+*.parquet
+__pycache__/
+*.pyc
+.venv/
+venv/
+.vscode/
